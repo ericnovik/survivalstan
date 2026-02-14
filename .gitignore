@@ -1,0 +1,15 @@
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+.DS_Store
+*.o
+*.so
+*.dll
+*.tar.gz
+.Rcheck/
+src/*.o
+src/*.so
+inst/doc/
+doc/
+Meta/

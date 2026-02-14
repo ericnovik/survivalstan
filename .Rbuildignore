@@ -1,0 +1,6 @@
+^\.git$
+^\.Rproj\.user$
+^\.gitignore$
+^\.Rhistory$
+^MIGRATION_PLAN\.md$
+^README\.md$
